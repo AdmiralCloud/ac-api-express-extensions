@@ -1,3 +1,33 @@
+## [1.1.52](https://github.com/admiralcloud/ac-api-express-extensions/compare/v1.1.51..v1.1.52) (2026-11-29 15:04:20)
+
+
+### Bug Fix
+
+
+* **Misc:**  Match nested property actions case-insensitively | MP | [491ecda2fb28c91432fbe5ad298e82c521ad8cad](https://github.com/admiralcloud/ac-api-express-extensions/commit/491ecda2fb28c91432fbe5ad298e82c521ad8cad)    
+Match nested property actions case-insensitively in mapFieldDefinition. Add sanitizer and prepareDocumentation tests for camelCased actions and nullAllowedFor. Clarify in the README how required/requiredFor behave in the sanitizer versus the APIdoc output.  
+Related issues: [browse/AC-9419#AC-9419](https://admiralcloud.atlassian.net/browse/AC-9419) Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+* **Misc:**  Normalize action case in apiDoc lookups | MP | [bc113edd72c80c45b3d6c9e4d9d4519546a8d9d4](https://github.com/admiralcloud/ac-api-express-extensions/commit/bc113edd72c80c45b3d6c9e4d9d4519546a8d9d4)    
+Make all action-based lookups in prepareDocumentation, mapFieldDefinition, processFields and fieldDefinition case-insensitive, including examples, response type, enumFor and iamPermissionsFor. Add tests for camelCased actions and document the For/non-For property semantics in the README.  
+Related issues: [browse/AC-9419#AC-9419](https://admiralcloud.atlassian.net/browse/AC-9419)
+* **sanitizer:** Normalize action case in apiDoc field definitions | MP | [8c9d4d8fa3619f25aa288ba4ab52c2d2cbc36db2](https://github.com/admiralcloud/ac-api-express-extensions/commit/8c9d4d8fa3619f25aa288ba4ab52c2d2cbc36db2)    
+Normalize action case in apiDoc field definitions (requiredFor, nullAllowedFor, descriptions)  
+Related issues: [browse/AC-9419#AC-9419](https://admiralcloud.atlassian.net/browse/AC-9419)
+### Chores
+
+
+* **App:** Updated packages | MP | [145eb2326dec3163fad444e20fdcf8bd77273cc2](https://github.com/admiralcloud/ac-api-express-extensions/commit/145eb2326dec3163fad444e20fdcf8bd77273cc2)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+* **Misc:** Updated packages | MP | [2866425bda256a923013dff5be059badc299ae89](https://github.com/admiralcloud/ac-api-express-extensions/commit/2866425bda256a923013dff5be059badc299ae89)    
+Updated packages  
+Related issues: [browse/master#master](https://admiralcloud.atlassian.net/browse/master)
+### Chores
+
+
+* **App:** Removed test exit code fallback | MP | [8d163fae70f4fbe768a4a01efdedd32b8f77501b](https://github.com/admiralcloud/ac-api-express-extensions/commit/8d163fae70f4fbe768a4a01efdedd32b8f77501b)    
+Removed the || : fallback from the test script so failing tests make yarn test fail.  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 ## [1.1.51](https://github.com/admiralcloud/ac-api-express-extensions/compare/v1.1.50..v1.1.51) (2026-10-16 15:23:09)
 
 
