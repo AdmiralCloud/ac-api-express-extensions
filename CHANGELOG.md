@@ -1,3 +1,12 @@
+## [1.1.53](https://github.com/admiralcloud/ac-api-express-extensions/compare/v1.1.52..v1.1.53) (2026-11-29 15:20:29)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [30e541d3228aa75d5c4a0875a1c460f62e9f585e](https://github.com/admiralcloud/ac-api-express-extensions/commit/30e541d3228aa75d5c4a0875a1c460f62e9f585e)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 ## [1.1.52](https://github.com/admiralcloud/ac-api-express-extensions/compare/v1.1.51..v1.1.52) (2026-11-29 15:04:20)
 
 
